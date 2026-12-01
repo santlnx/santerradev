@@ -1,6 +1,6 @@
 <!-- ===================== BANNER ===================== -->
 <p align="center">
-  <img width="100%" src="./assets/banner.svg" alt="Bem-vindo ao GitHub do Santerra" />
+  <img width="100%" src="./assets/banner.svg" alt="Bem-vindo ao GitHub do Sant" />
 </p>
 
 <!-- ===================== REDES SOCIAIS ===================== -->
@@ -27,7 +27,7 @@
 
 <img align="right" width="230" src="./assets/atomo.svg" alt="Astronauta flutuando" />
 
-**Olá! Eu sou o Antonio Santerra 👋**
+**Olá! Eu sou o Sant 👋**
 
 Desenvolvedor de software com interesse em tecnologia, inovação e construção de soluções digitais. Minha trajetória combina **desenvolvimento full stack**, **automação de processos** e **integração de sistemas**, sempre buscando transformar ideias em aplicações funcionais e eficientes.
 
